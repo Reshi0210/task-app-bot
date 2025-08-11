@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: task_app_bot
+
+  profiles:
+    active:
+      - local
